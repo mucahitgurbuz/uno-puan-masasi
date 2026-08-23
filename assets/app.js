@@ -29,7 +29,19 @@
       cancel: "Cancel", writePoints: "Enter {n} points",
       cardValues: "Card values", leftInHand: "Left in hand", faceValue: "Face value",
       actionCards: "Skip, Reverse, Draw Two", wildCards: "Wild, Wild Draw Four",
-      storedNote: "Scores are kept in this browser — close the tab and the game picks up where you left it."
+      storedNote: "Scores are kept in this browser — close the tab and the game picks up where you left it.",
+      showAll: "Show everyone",
+      closeStage: "Close",
+      settings: "Settings",
+      goal: "Goal",
+      undoLast: "Undo last round",
+      nextPlayer: "Enter and next",
+      behindLeader: "{n} behind",
+      leaderNow: "Leading",
+      modeClassicHint: "Whoever goes out takes everyone else's remaining cards. First to the goal wins.",
+      modeEachHint: "Everyone adds up their own remaining cards. First past the limit is out; lowest wins.",
+      step1: "Who went out?",
+      step2: "Cards left in the other hands"
     },
     tr: {
       player: "Oyuncu {n}", scoring: "Sayım", modeClassic: "Kazanan toplar",
@@ -55,7 +67,19 @@
       cancel: "Vazgeç", writePoints: "{n} puanı yaz",
       cardValues: "Kart puanları", leftInHand: "Elde kalan", faceValue: "Üzerindeki sayı kadar",
       actionCards: "Pas, Yön Değiştir, +2 Çek", wildCards: "Joker, +4 Joker",
-      storedNote: "Puanlar bu tarayıcıda saklanır — sekmeyi kapatsan da oyun kaldığı yerden devam eder."
+      storedNote: "Puanlar bu tarayıcıda saklanır — sekmeyi kapatsan da oyun kaldığı yerden devam eder.",
+      showAll: "Herkese göster",
+      closeStage: "Kapat",
+      settings: "Ayarlar",
+      goal: "Hedef",
+      undoLast: "Son turu geri al",
+      nextPlayer: "Yaz ve sonrakine geç",
+      behindLeader: "{n} geride",
+      leaderNow: "Önde",
+      modeClassicHint: "Turu bitiren, diğerlerinin elinde kalanı alır. Hedefe ilk ulaşan kazanır.",
+      modeEachHint: "Herkes kendi elinde kalanı yazar. Sınırı ilk geçen yanar, en düşük kazanır.",
+      step1: "Turu kim bitirdi?",
+      step2: "Diğerlerinin elinde kalanlar"
     },
     de: {
       player: "Spieler {n}", scoring: "Zählweise", modeClassic: "Gewinner sammelt",
@@ -81,7 +105,19 @@
       cancel: "Abbrechen", writePoints: "{n} Punkte eintragen",
       cardValues: "Kartenwerte", leftInHand: "Auf der Hand", faceValue: "Aufgedruckte Zahl",
       actionCards: "Aussetzen, Richtungswechsel, Zieh Zwei", wildCards: "Joker, Joker Zieh Vier",
-      storedNote: "Die Punkte bleiben in diesem Browser — Tab zu, Spiel geht später weiter."
+      storedNote: "Die Punkte bleiben in diesem Browser — Tab zu, Spiel geht später weiter.",
+      showAll: "Allen zeigen",
+      closeStage: "Schließen",
+      settings: "Einstellungen",
+      goal: "Ziel",
+      undoLast: "Letzte Runde zurück",
+      nextPlayer: "Eintragen & weiter",
+      behindLeader: "{n} zurück",
+      leaderNow: "Führt",
+      modeClassicHint: "Wer rauskommt, bekommt die Restkarten aller anderen. Wer das Ziel zuerst erreicht, gewinnt.",
+      modeEachHint: "Jeder zählt seine eigenen Restkarten. Wer das Limit zuerst überschreitet, ist raus; die niedrigste Zahl gewinnt.",
+      step1: "Wer ist rausgekommen?",
+      step2: "Restkarten der anderen"
     },
     es: {
       player: "Jugador {n}", scoring: "Recuento", modeClassic: "El ganador suma",
@@ -107,7 +143,19 @@
       cancel: "Cancelar", writePoints: "Anotar {n} puntos",
       cardValues: "Valor de las cartas", leftInHand: "En la mano", faceValue: "El número impreso",
       actionCards: "Salta, Cambio de sentido, Roba dos", wildCards: "Comodín, Comodín +4",
-      storedNote: "Los puntos se guardan en este navegador — cierra la pestaña y la partida sigue donde la dejaste."
+      storedNote: "Los puntos se guardan en este navegador — cierra la pestaña y la partida sigue donde la dejaste.",
+      showAll: "Mostrar a todos",
+      closeStage: "Cerrar",
+      settings: "Ajustes",
+      goal: "Objetivo",
+      undoLast: "Deshacer la última ronda",
+      nextPlayer: "Anotar y siguiente",
+      behindLeader: "{n} detrás",
+      leaderNow: "Va en cabeza",
+      modeClassicHint: "Quien se queda sin cartas se lleva las que les quedan a los demás. Gana quien llegue antes al objetivo.",
+      modeEachHint: "Cada uno suma las cartas que le quedan. El primero en pasar el límite queda fuera; gana la más baja.",
+      step1: "¿Quién terminó la ronda?",
+      step2: "Cartas que les quedan a los demás"
     }
   };
 
@@ -183,30 +231,42 @@
     render();
   }
 
+  /* ── view state ────────────────────────────── */
+  var setOpen = state.rounds.length === 0;   // settings are only interesting before round 1
+  var stageOn = false;                       // full-screen "show everyone" view
+  var wakeLock = null;
+  // A host page with its own static article already carries the card-value table.
+  var staticTitle = !!document.querySelector("h1[data-static]");
+
   /* ── views ─────────────────────────────────── */
-  function mast() {
+  function setbar() {
     var classic = state.mode === "classic";
-    return '' +
-      '<header class="masthead">' +
-        '<div class="rulebar">' +
-          "<label>" +
-            '<span class="eyebrow">' + t("scoring") + "</span>" +
-            '<select id="mode">' +
-              '<option value="classic"' + (classic ? " selected" : "") + ">" + t("modeClassic") + "</option>" +
-              '<option value="each"' + (!classic ? " selected" : "") + ">" + t("modeEach") + "</option>" +
-            "</select>" +
-          "</label>" +
-          "<label>" +
-            '<span class="eyebrow">' + t("limit") + "</span>" +
-            '<input class="numfield" id="target" inputmode="numeric" value="' + state.target + '">' +
-          "</label>" +
+    var limitLabel = classic ? t("goal") : t("limit");
+    var summary = (classic ? t("modeClassic") : t("modeEach")) + " · " + limitLabel + " " + state.target;
+    var head = '<button class="setToggle" id="setToggle" aria-expanded="' + setOpen + '">' +
+      '<span class="eyebrow">' + t("settings") + "</span><b>" + summary + "</b>" +
+      '<span class="chev" aria-hidden="true">' + (setOpen ? "▴" : "▾") + "</span></button>";
+
+    if (!setOpen) return '<div class="setbar">' + head + "</div>";
+
+    var modes = [["classic", t("modeClassic"), t("modeClassicHint")],
+                 ["each", t("modeEach"), t("modeEachHint")]].map(function (m) {
+      return '<button class="modecard" data-mode="' + m[0] + '" aria-pressed="' +
+        (state.mode === m[0]) + '"><b>' + m[1] + "</b><small>" + m[2] + "</small></button>";
+    }).join("");
+
+    return '<div class="setbar open">' + head +
+      '<div class="setbody">' +
+        '<div class="modepick">' + modes + "</div>" +
+        '<div class="limitrow">' +
+          '<label><span class="eyebrow">' + limitLabel + "</span>" +
+            '<input class="numfield" id="target" inputmode="numeric" value="' + state.target + '"></label>' +
           '<span class="spacer"></span>' +
           '<button class="ghost" id="reset"' +
             (resetArm ? ' style="color:var(--i1);border-color:var(--i1)"' : "") + ">" +
             (resetArm ? t("clearRounds") : t("newGame")) + "</button>" +
         "</div>" +
-        '<p class="note">' + t(classic ? "ruleClassic" : "ruleEach", { n: state.target }) + "</p>" +
-      "</header>";
+      "</div></div>";
   }
 
   function board() {
@@ -219,7 +279,7 @@
         ? (left ? t("toGoal", { n: left }) : t("atGoal"))
         : (left ? t("toLimit", { n: left }) : t("busted"));
       return '' +
-        '<article class="pcard' + (rank === 1 && any ? " lead" : "") + '" style="' + vars(i) + '">' +
+        '<article class="pcard' + (rank === 1 && any ? " frontrunner" : "") + '" style="' + vars(i) + '">' +
           '<div class="face">' +
             '<div class="rank">' +
               (rank === 1 && any ? '<span class="crown" aria-hidden="true">★</span>' : "") + rank + ".</div>" +
@@ -231,7 +291,10 @@
           "</div>" +
         "</article>";
     }).join("");
-    return '<section class="board">' + cards + "</section>" + (v ? banner(v) : "");
+    return '<section class="board">' + cards + "</section>" +
+      '<button class="showall" id="showall"><span class="ico" aria-hidden="true">⤢</span>' +
+        t("showAll") + "</button>" +
+      (v ? banner(v) : "");
   }
 
   function banner(v) {
@@ -249,6 +312,10 @@
       "</section>";
   }
 
+  function step(no, label) {
+    return '<div class="step"><span class="stepno">' + no + "</span>" + label + "</div>";
+  }
+
   function entry() {
     var chips = [0, 1, 2, 3].map(function (i) {
       return '<button class="chip" data-win="' + i + '" aria-pressed="' + (draft.w === i) +
@@ -257,8 +324,8 @@
 
     var rows = "";
     if (draft.w !== null) {
-      rows = '<div class="rows">' + [0, 1, 2, 3].filter(function (i) { return i !== draft.w; })
-        .map(function (i) {
+      rows = step(2, t("step2")) + '<div class="rows">' +
+        [0, 1, 2, 3].filter(function (i) { return i !== draft.w; }).map(function (i) {
           return '<div class="prow" style="' + vars(i) + '">' +
             '<span class="who"><span class="dot"></span><span>' + esc(name(i)) + "</span></span>" +
             '<button class="count" data-pad="' + i + '">' + t("countCards") + "</button>" +
@@ -269,13 +336,17 @@
         }).join("") + "</div>";
     }
 
-    var line = draft.w === null ? t("pickWinner")
+    var line = draft.w === null ? t("step1")
       : (state.mode === "classic" ? t("takesRound", { name: esc(name(draft.w)) }) : t("dealtTotal"));
+
+    var undo = state.rounds.length
+      ? '<button class="undo" id="undo"><span aria-hidden="true">↩</span> ' + t("undoLast") + "</button>"
+      : '<span class="eyebrow">' + t("cardsLeft") + "</span>";
 
     return '' +
       '<section class="panel">' +
-        '<div class="panelhead"><h2>' + t("roundN", { n: state.rounds.length + 1 }) + "</h2>" +
-          '<span class="eyebrow">' + t("cardsLeft") + "</span></div>" +
+        '<div class="panelhead"><h2>' + t("roundN", { n: state.rounds.length + 1 }) + "</h2>" + undo + "</div>" +
+        step(1, t("step1")) +
         '<div class="chips">' + chips + "</div>" + rows +
         '<div class="tally"><span>' + line + "</span><b>" +
           (draft.w === null ? "—" : draftSum()) + "</b></div>" +
@@ -330,6 +401,15 @@
       "</section>";
   }
 
+  // Which of the other players still has no value typed — drives the pad's chain button.
+  function nextBlank(after) {
+    var others = [0, 1, 2, 3].filter(function (i) { return i !== draft.w; });
+    var from = others.indexOf(after) + 1;
+    for (var k = from; k < others.length; k++) if (draft.pts[others[k]] === null) return others[k];
+    for (var j = 0; j < from - 1; j++) if (draft.pts[others[j]] === null) return others[j];
+    return null;
+  }
+
   function pad() {
     if (padFor === null) return '<div class="pad" id="pad" hidden></div>';
     var sum = padStack.reduce(function (a, b) { return a + b; }, 0);
@@ -343,6 +423,10 @@
       ? padStack.map(function (v) { return "<em>" + v + "</em>"; }).join("")
       : '<span class="ph">' + t("padHint") + "</span>";
 
+    var chain = nextBlank(padFor);
+    var okLabel = chain === null ? t("writePoints", { n: sum })
+      : t("nextPlayer") + " →";
+
     return '' +
       '<div class="pad" id="pad">' +
         '<div class="padbox" style="' + vars(padFor) + '" role="dialog" aria-label="' + esc(t("padAria")) + '">' +
@@ -353,21 +437,68 @@
           '<div class="keys">' + keys + "</div>" +
           '<div class="padfoot">' +
             '<button class="ghost" data-padcancel="1">' + t("cancel") + "</button>" +
-            '<button class="primary" data-padok="1">' + t("writePoints", { n: sum }) + "</button>" +
+            '<button class="primary" data-padok="1">' + okLabel + "</button>" +
           "</div>" +
         "</div>" +
       "</div>";
   }
 
-  // A host page with its own static article already carries the card-value table.
-  var staticTitle = !!document.querySelector("h1[data-static]");
+  /* The whole point of "show everyone": scores only, big, ranked, nothing else
+     on screen. Sized in vh so one row per player fills the height in portrait
+     and landscape alike — hand the phone round without rotating it back. */
+  function stage() {
+    if (!stageOn) return '<div class="stage" id="stage" hidden></div>';
+    var x = totals(), ord = order(), lead = x[ord[0]];
+    var rows = ord.map(function (i, k) {
+      var gap = Math.abs(x[i] - lead);
+      var side = k === 0 ? '<span class="sgap lead">' + t("leaderNow") + "</span>"
+        : '<span class="sgap">' + t("behindLeader", { n: gap }) + "</span>";
+      return '<li style="' + vars(i) + '">' +
+        '<span class="srank">' + (k + 1) + "</span>" +
+        '<span class="sname">' + esc(name(i)) + "</span>" +
+        side + '<span class="stot">' + x[i] + "</span></li>";
+    }).join("");
+    return '' +
+      '<div class="stage" id="stage">' +
+        '<div class="stagehead">' +
+          "<span>" + t("roundN", { n: state.rounds.length + 1 }) + "</span>" +
+          "<span>" + (state.mode === "classic" ? t("goal") : t("limit")) + " " + state.target + "</span>" +
+          '<button class="stageclose" id="stageclose" aria-label="' + esc(t("closeStage")) + '">×</button>' +
+        "</div>" +
+        '<ol class="stagelist">' + rows + "</ol>" +
+      "</div>";
+  }
 
   function render() {
     document.getElementById("app").innerHTML =
-      mast() + board() + entry() + log() + (staticTitle ? "" : legend()) + pad();
+      setbar() + board() + entry() + log() + (staticTitle ? "" : legend()) + pad() + stage();
+    document.body.classList.toggle("noscroll", stageOn);
   }
 
   /* ── behaviour ─────────────────────────────── */
+  function openStage() {
+    stageOn = true; render();
+    try {
+      var el = document.documentElement;
+      if (el.requestFullscreen) { var r = el.requestFullscreen(); if (r && r.catch) r.catch(function () {}); }
+    } catch (e) {}
+    try {
+      if (navigator.wakeLock && navigator.wakeLock.request) {
+        navigator.wakeLock.request("screen").then(function (l) { wakeLock = l; }, function () {});
+      }
+    } catch (e) {}
+  }
+
+  function closeStage() {
+    stageOn = false; render();
+    try {
+      if (document.fullscreenElement && document.exitFullscreen) {
+        var r = document.exitFullscreen(); if (r && r.catch) r.catch(function () {});
+      }
+    } catch (e) {}
+    try { if (wakeLock) { wakeLock.release(); wakeLock = null; } } catch (e) {}
+  }
+
   function saveRound() {
     if (draft.w === null) return;
     var p = [0, 0, 0, 0];
@@ -375,7 +506,14 @@
     else for (var i = 0; i < 4; i++) p[i] = i === draft.w ? 0 : (draft.pts[i] || 0);
     state.rounds.push({ w: draft.w, p: p });
     draft = { w: null, pts: [null, null, null, null] };
+    setOpen = false;
     commit();
+    // the new totals are above the form — bring them into view so the save is visible
+    var b = document.querySelector(".board");
+    if (b && b.scrollIntoView) {
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      b.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    }
   }
 
   function newGame() {
@@ -397,11 +535,20 @@
   var app = document.getElementById("app");
 
   app.addEventListener("click", function (e) {
-    var el = e.target.closest(
-      "[data-win],[data-pad],[data-del],[data-add],[data-back],[data-padok],[data-padcancel],#save,#reset,#reset2");
-    if (!el) { if (e.target.id === "pad") { padFor = null; render(); } return; }
+    var el = e.target.closest("[data-win],[data-pad],[data-del],[data-add],[data-back]," +
+      "[data-padok],[data-padcancel],[data-mode],#save,#reset,#reset2,#undo,#setToggle,#showall,#stageclose");
+    if (!el) {
+      if (e.target.id === "pad") { padFor = null; render(); }
+      if (e.target.id === "stage") closeStage();
+      return;
+    }
+    if (el.id === "showall") return openStage();
+    if (el.id === "stageclose") return closeStage();
+    if (el.id === "setToggle") { setOpen = !setOpen; return render(); }
     if (el.id === "reset" || el.id === "reset2") return newGame();
     if (el.id === "save") return saveRound();
+    if (el.id === "undo") { state.rounds.pop(); return commit(); }
+    if (el.dataset.mode !== undefined) { state.mode = el.dataset.mode; return commit(); }
     if (el.dataset.win !== undefined) {
       var w = +el.dataset.win;
       draft.w = draft.w === w ? null : w;
@@ -415,7 +562,9 @@
     if (el.dataset.padcancel !== undefined) { padFor = null; return render(); }
     if (el.dataset.padok !== undefined) {
       draft.pts[padFor] = padStack.reduce(function (a, b) { return a + b; }, 0);
-      padFor = null; return render();
+      var chain = nextBlank(padFor);          // keep counting without closing the sheet
+      padFor = chain; padStack = [];
+      return render();
     }
   });
 
@@ -431,7 +580,6 @@
 
   app.addEventListener("change", function (e) {
     var f = e.target;
-    if (f.id === "mode") { state.mode = f.value === "each" ? "each" : "classic"; return commit(); }
     if (f.id === "target") { var v = clean(f.value); state.target = v < 50 ? 50 : v; return commit(); }
     if (f.classList.contains("pname")) {
       var n = f.value.trim().slice(0, 14);
@@ -443,7 +591,14 @@
 
   app.addEventListener("keydown", function (e) {
     if (e.key === "Enter" && e.target.classList && e.target.classList.contains("pname")) e.target.blur();
-    if (e.key === "Escape" && padFor !== null) { padFor = null; render(); }
+    if (e.key !== "Escape") return;
+    if (padFor !== null) { padFor = null; render(); }
+    else if (stageOn) closeStage();
+  });
+
+  document.addEventListener("fullscreenchange", function () {
+    // leaving full screen by a system gesture should close the stage too
+    if (!document.fullscreenElement && stageOn) closeStage();
   });
 
   render();

@@ -16,6 +16,7 @@ LASTMOD = "2026-08-23"
 L = {}
 
 L["en"] = dict(
+  h1="UNO Scoreboard",
   dir="", label="EN", native="English", locale="en_US",
   title="UNO Scoreboard — Online Score Tracker for 4 Players",
   desc="Online UNO scoreboard for 4 players. Tap the cards left in a hand and it adds them up — rounds, standings and the run to 500 on one screen. Free, no sign-up.",
@@ -60,6 +61,7 @@ L["en"] = dict(
 )
 
 L["tr"] = dict(
+  h1="UNO Puan Masası",
   dir="tr", label="TR", native="Türkçe", locale="tr_TR",
   title="UNO Puan Tablosu — 4 Kişilik Online Skor Takibi",
   desc="4 kişilik UNO için online puan tablosu. Elde kalan kartlara dokun, toplamı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Ücretsiz, üyeliksiz.",
@@ -105,6 +107,7 @@ L["tr"] = dict(
 )
 
 L["de"] = dict(
+  h1="UNO Punktezähler",
   dir="de", label="DE", native="Deutsch", locale="de_DE",
   title="UNO Punktezähler — Online Punktetabelle für 4 Spieler",
   desc="Online-Punktetabelle für UNO zu viert. Tippe die Restkarten an, gezählt wird von selbst — Runden, Rangliste und der Weg zu 500 auf einem Bildschirm. Kostenlos.",
@@ -150,6 +153,7 @@ L["de"] = dict(
 )
 
 L["es"] = dict(
+  h1="Marcador de UNO",
   dir="es", label="ES", native="Español", locale="es_ES",
   title="Marcador de UNO — Contador de puntos para 4 jugadores",
   desc="Marcador de UNO online para 4 jugadores. Toca las cartas que quedan en la mano y suma solo — rondas, clasificación y el camino a 500 en una pantalla. Gratis.",
@@ -227,8 +231,8 @@ def build(code):
     faq_html = "\n".join("        <h3>%s</h3>\n        <p>%s</p>" % qa for qa in c["faq"])
 
     ld = json.dumps([
-      {"@context":"https://schema.org","@type":"WebApplication","name":"UNO Scoreboard",
-       "url":url,"applicationCategory":"GameApplication","operatingSystem":"Web",
+      {"@context":"https://schema.org","@type":"WebApplication","name":c["h1"],
+       "alternateName":"UNO Scoreboard","url":url,"applicationCategory":"GameApplication","operatingSystem":"Web",
        "inLanguage":code,"description":c["desc"],
        "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
        "author":{"@type":"Person","name":AUTHOR,"url":AUTHOR_URL}},
@@ -286,7 +290,7 @@ def build(code):
 <div class="langbar"><nav class="langs" aria-label="Language">{switcher}</nav></div>
 
 <header class="hero">
-  <h1 data-static>UNO Scoreboard<span class="suitdots" aria-hidden="true"><i style="background:var(--i1)"></i><i style="background:var(--i2)"></i><i style="background:var(--i3)"></i><i style="background:var(--i4)"></i></span></h1>
+  <h1 data-static>{h1}<span class="suitdots" aria-hidden="true"><i style="background:var(--i1)"></i><i style="background:var(--i2)"></i><i style="background:var(--i3)"></i><i style="background:var(--i4)"></i></span></h1>
   <p class="lead">{lead}</p>
 </header>
 
