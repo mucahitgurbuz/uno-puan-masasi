@@ -1,0 +1,37 @@
+{
+  "name": "UNO Scoreboard",
+  "short_name": "UNO",
+  "description": "4 kişilik UNO için online puan tablosu. Elde kalan kartlara dokun, toplamı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Ücretsiz, üyeliksiz.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/",
+  "scope": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#131019",
+  "theme_color": "#131019",
+  "categories": [
+    "games",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

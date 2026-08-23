@@ -1,0 +1,37 @@
+{
+  "name": "UNO Scoreboard",
+  "short_name": "UNO",
+  "description": "Online UNO scoreboard for 4 players. Tap the cards left in a hand and it adds them up — rounds, standings and the run to 500 on one screen. Free, no sign-up.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
+  "scope": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#131019",
+  "theme_color": "#131019",
+  "categories": [
+    "games",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

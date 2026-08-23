@@ -1,0 +1,37 @@
+{
+  "name": "UNO Scoreboard",
+  "short_name": "UNO",
+  "description": "Online-Punktetabelle für UNO zu viert. Tippe die Restkarten an, gezählt wird von selbst — Runden, Rangliste und der Weg zu 500 auf einem Bildschirm. Kostenlos.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/de/",
+  "scope": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#131019",
+  "theme_color": "#131019",
+  "categories": [
+    "games",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://mucahitgurbuz.github.io/uno-puan-masasi/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

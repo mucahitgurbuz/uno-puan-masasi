@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mucahitgurbuz.github.io/uno-puan-masasi/sitemap.xml
