@@ -253,6 +253,7 @@ def build(code):
 <link rel="canonical" href="{url}">
 {alts}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="google-site-verification" content="--69Ku6Po7zBazGgv_LEvgv2dXKL4c4W4TKJ2RplYC0">
 <meta name="author" content="{author}">
 <meta name="theme-color" content="#EFEEF4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131019" media="(prefers-color-scheme: dark)">
