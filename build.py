@@ -11,15 +11,15 @@ import io, json, os
 SITE = "https://mucahitgurbuz.github.io/uno-puan-masasi/"
 REPO = "https://github.com/mucahitgurbuz/uno-puan-masasi"
 AUTHOR, AUTHOR_URL, TWITTER = "Mücahit Gürbüz", "https://mucahitgurbuz.dev", "@Sosyal_Muhendis"
-LASTMOD = "2026-08-23"
+LASTMOD = "2026-09-04"
 
 L = {}
 
 L["en"] = dict(
   h1="UNO Scoreboard",
   dir="", label="EN", native="English", locale="en_US",
-  title="UNO Scoreboard — Online Score Tracker for 4 Players",
-  desc="Online UNO scoreboard for 4 players. Tap the cards left in a hand and it adds them up — rounds, standings and the run to 500 on one screen. Free, no sign-up.",
+  title="UNO Scoreboard — Free Online Score Tracker & Points Calculator",
+  desc="Free UNO scoreboard for 4 players. Tap the cards left in a hand and it adds the points — rounds, standings and the race to 500 on one screen. No sign-up.",
   lead="A scoreboard for four-player UNO. Tap the cards left in a hand and let it do the adding.",
   og_tagline="Tap the cards left in a hand<br>and let it do the adding.",
   noscript="The scoreboard needs JavaScript to run. You can still read the UNO scoring rules below.",
@@ -37,6 +37,7 @@ L["en"] = dict(
   rule2_h3="2. Everyone counts their own — the common house rule",
   rule2_p="Here nobody scores off anyone else's cards: each player adds what is left in <strong>their own hand</strong> to their own column, and whoever went out takes zero. The first player past the limit is out, and the <strong>lowest score</strong> wins. The same number is a danger line here rather than a target, and the bar on each card fills accordingly.",
   how_h2="How to use it",
+  how_intro="It replaces the paper UNO score sheet: the same columns, one per player, but the adding is done for you.",
   how_steps=["Tap the names on the cards to enter the players.",
              "Pick the scoring rule and the point limit — 500 by default.",
              "When a round ends, tap <strong>the player who went out</strong>.",
@@ -44,7 +45,9 @@ L["en"] = dict(
              "<strong>“Save round”</strong> — the points land on the cards and in the round history."],
   how_p="Got a round wrong? The <strong>×</strong> in the round history removes it and every total recalculates on the spot. When someone crosses the limit the game ends by itself and names the winner.",
   faq_h2="Frequently asked questions",
-  faq=[("How many points does a game of UNO go to?",
+  faq=[("How do you keep score in UNO?",
+        "When a round ends, every card still in a hand is worth points: 0–9 at face value, Skip, Reverse and Draw Two 20 each, Wild and Wild Draw Four 50 each. Under the official rule the player who went out collects all of it; under the common house rule everyone writes down their own. The game runs to 500 points."),
+       ("How many points does a game of UNO go to?",
         "The official rule ends the game at 500. House rules of 200 or 300 are common too — put whatever number you play to in the “Limit” box and the standings and end screen follow it."),
        ("How many points is a Wild card in UNO?",
         "Wild and Wild Draw Four are both 50 points. Skip, Reverse and Draw Two are 20 each, and number cards count their face value."),
@@ -55,7 +58,9 @@ L["en"] = dict(
        ("How many players does it handle?",
         "This scoreboard is built for 4 players — the table UNO is most often played at."),
        ("Is it free? Do I need an account?",
-        "It is free and needs no account. Open the page and play; on a phone you can add it to your home screen and use it like an app.")],
+        "It is free and needs no account. Open the page and play; on a phone you can add it to your home screen and use it like an app."),
+       ("Does it work on iPhone and Android?",
+        "Yes. It runs in any phone browser, and from Safari or Chrome you can add it to your home screen and open it like an app. Nothing to install from a store.")],
   foot_src="Open source", foot_link="View the source on GitHub",
   trademark="UNO is a registered trademark of Mattel. This is an independent scoreboard with no affiliation to Mattel.",
 )
@@ -63,8 +68,8 @@ L["en"] = dict(
 L["tr"] = dict(
   h1="UNO Puan Masası",
   dir="tr", label="TR", native="Türkçe", locale="tr_TR",
-  title="UNO Puan Tablosu — 4 Kişilik Online Skor Takibi",
-  desc="4 kişilik UNO için online puan tablosu. Elde kalan kartlara dokun, toplamı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Ücretsiz, üyeliksiz.",
+  title="UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama ve Skor Takibi",
+  desc="4 kişilik UNO için ücretsiz online puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.",
   lead="4 kişilik UNO için puan tablosu. Elde kalan kartlara tek tek dokun, toplamı kendisi hesaplasın.",
   og_tagline="Elde kalan kartlara dokun,<br>toplamı kendisi hesaplasın.",
   noscript="Puan tablosunun çalışması için tarayıcında JavaScript’in açık olması gerekiyor. UNO puanlama kurallarını aşağıdan yine de okuyabilirsin.",
@@ -83,6 +88,7 @@ L["tr"] = dict(
   rule2_h3="2. Herkes kendi elini yazar — yaygın ev kuralı",
   rule2_p="Bu kuralda kimse başkasının kartından puan almaz: her oyuncu elinde kalanı <strong>kendi hanesine</strong> yazar, turu bitiren 0 alır. Sınırı ilk geçen oyuncu yanar ve oyunu <strong>en düşük puanlı</strong> oyuncu kazanır. Aynı sayı burada hedef değil, tehlike çizgisidir; kartlardaki çubuk da ona göre dolar.",
   how_h2="Nasıl kullanılır?",
+  how_intro="Kâğıt UNO puan cetvelinin yerini tutar: yine her oyuncuya bir sütun, ama toplama işini o yapar.",
   how_steps=["Kartlardaki isimlere dokunup oyuncu adlarını yaz.",
              "Sayım kuralını ve puan sınırını seç — varsayılan 500.",
              "Tur bitince <strong>turu bitiren oyuncuya</strong> dokun.",
@@ -90,7 +96,9 @@ L["tr"] = dict(
              "<strong>“Turu kaydet”</strong> — puanlar kartlara ve tur geçmişine işlenir."],
   how_p="Yanlış girdiğin bir turu tur geçmişindeki <strong>×</strong> ile silebilirsin; bütün toplamlar anında yeniden hesaplanır. Biri sınırı geçtiğinde oyun kendiliğinden biter ve kazananı söyler.",
   faq_h2="Sık sorulan sorular",
-  faq=[("UNO kaç puana kadar oynanır?",
+  faq=[("UNO’da puan nasıl hesaplanır?",
+        "Tur bittiğinde oyuncuların elinde kalan her kart puan sayılır: 0–9 kartları üzerindeki sayı kadar, Pas, Yön Değiştir ve +2 Çek 20’şer, Joker ve +4 Joker 50’şer puan. Resmî kuralda turu bitiren oyuncu bu puanların hepsini alır; yaygın ev kuralında ise herkes kendi elinde kalanı kendi hanesine yazar. Oyun 500 puana kadar sürer."),
+       ("UNO kaç puana kadar oynanır?",
         "Resmî kuralda oyun 500 puanda biter. Ev kurallarında 200 veya 300 de yaygındır; tablodaki “Sınır” kutusuna istediğin sayıyı yazabilirsin, sıralama ve bitiş ekranı ona göre çalışır."),
        ("UNO’da Joker kaç puan?",
         "Joker ve +4 Joker’in ikisi de 50 puandır. Pas, Yön Değiştir ve +2 Çek kartları 20’şer puan; sayı kartları ise üzerlerindeki değer kadar sayılır."),
@@ -101,7 +109,9 @@ L["tr"] = dict(
        ("Kaç kişi oynayabilir?",
         "Bu tablo 4 oyuncu için tasarlandı — UNO’nun en yaygın oynandığı masa düzeni."),
        ("Ücretsiz mi, üyelik gerekiyor mu?",
-        "Tamamen ücretsiz ve üyeliksiz. Sayfayı açman yeterli; telefonda ana ekrana ekleyip uygulama gibi de kullanabilirsin.")],
+        "Tamamen ücretsiz ve üyeliksiz. Sayfayı açman yeterli; telefonda ana ekrana ekleyip uygulama gibi de kullanabilirsin."),
+       ("iPhone ve Android’de çalışıyor mu?",
+        "Evet. Her telefon tarayıcısında çalışır; Safari ya da Chrome’dan ana ekrana ekleyip uygulama gibi açabilirsin. Mağazadan bir şey indirmen gerekmez.")],
   foot_src="Açık kaynak", foot_link="GitHub’da kaynağı gör",
   trademark="UNO, Mattel’in tescilli markasıdır. Bu araç bağımsız bir puan tablosudur; Mattel ile bir ilişkisi yoktur.",
 )
@@ -109,8 +119,8 @@ L["tr"] = dict(
 L["de"] = dict(
   h1="UNO Punktezähler",
   dir="de", label="DE", native="Deutsch", locale="de_DE",
-  title="UNO Punktezähler — Online Punktetabelle für 4 Spieler",
-  desc="Online-Punktetabelle für UNO zu viert. Tippe die Restkarten an, gezählt wird von selbst — Runden, Rangliste und der Weg zu 500 auf einem Bildschirm. Kostenlos.",
+  title="UNO Punktezähler — Punktetabelle und Punkterechner, kostenlos",
+  desc="Kostenlose UNO-Punktetabelle für 4 Spieler. Restkarten antippen, die Punkte zählt sie selbst — Runden, Rangliste und der Weg zu 500 auf einem Bildschirm.",
   lead="Punktetabelle für UNO zu viert. Tippe die Karten an, die auf der Hand geblieben sind — das Rechnen übernimmt sie.",
   og_tagline="Restkarten antippen,<br>gezählt wird von selbst.",
   noscript="Für die Punktetabelle muss JavaScript aktiviert sein. Die UNO-Punkteregeln kannst du trotzdem unten nachlesen.",
@@ -129,6 +139,7 @@ L["de"] = dict(
   rule2_h3="2. Jeder zählt sein Blatt — die verbreitete Hausregel",
   rule2_p="Hier punktet niemand über fremde Karten: Jeder schreibt sich an, was ihm <strong>selbst auf der Hand</strong> geblieben ist, und wer rausgekommen ist, bekommt null. Wer das Limit zuerst überschreitet, ist raus, und die <strong>niedrigste Punktzahl</strong> gewinnt. Dieselbe Zahl ist hier keine Zielmarke, sondern eine Gefahrenlinie — der Balken auf den Karten füllt sich entsprechend.",
   how_h2="So funktioniert es",
+  how_intro="Er ersetzt den Zettel mit der UNO-Punktetabelle: eine Spalte pro Spieler wie gehabt, nur das Rechnen übernimmt er.",
   how_steps=["Auf die Namen auf den Karten tippen und die Mitspieler eintragen.",
              "Zählweise und Punktelimit wählen — voreingestellt sind 500.",
              "Am Rundenende <strong>den Spieler antippen, der rausgekommen ist</strong>.",
@@ -136,7 +147,9 @@ L["de"] = dict(
              "<strong>„Runde speichern“</strong> — die Punkte landen auf den Karten und im Rundenverlauf."],
   how_p="Runde vertippt? Das <strong>×</strong> im Rundenverlauf löscht sie, und alle Summen rechnen sich sofort neu. Überschreitet jemand das Limit, endet das Spiel von selbst und nennt den Gewinner.",
   faq_h2="Häufige Fragen",
-  faq=[("Bis wie viel Punkte spielt man UNO?",
+  faq=[("Wie zählt man bei UNO die Punkte?",
+        "Am Rundenende zählt jede Karte, die noch auf einer Hand liegt: Zahlenkarten ihren Wert, Aussetzen, Richtungswechsel und Zieh Zwei je 20, Joker und Joker Zieh Vier je 50. Nach der offiziellen Regel bekommt der Spieler, der rausgekommen ist, alle diese Punkte; nach der verbreiteten Hausregel schreibt sich jeder sein eigenes Blatt an. Gespielt wird bis 500 Punkte."),
+       ("Bis wie viel Punkte spielt man UNO?",
         "Offiziell endet das Spiel bei 500 Punkten. Hausregeln mit 200 oder 300 sind ebenso verbreitet — trag im Feld „Limit“ einfach eure Zahl ein, Rangliste und Endbildschirm richten sich danach."),
        ("Wie viele Punkte zählt ein Joker bei UNO?",
         "Joker und Joker Zieh Vier zählen beide 50 Punkte. Aussetzen, Richtungswechsel und Zieh Zwei je 20, Zahlenkarten ihren aufgedruckten Wert."),
@@ -147,7 +160,9 @@ L["de"] = dict(
        ("Für wie viele Spieler ist die Tabelle?",
         "Diese Punktetabelle ist für 4 Spieler gebaut — die Runde, in der UNO am häufigsten gespielt wird."),
        ("Ist das kostenlos? Brauche ich ein Konto?",
-        "Kostenlos und ohne Konto. Seite öffnen und loslegen; am Handy lässt sie sich zum Startbildschirm hinzufügen und wie eine App benutzen.")],
+        "Kostenlos und ohne Konto. Seite öffnen und loslegen; am Handy lässt sie sich zum Startbildschirm hinzufügen und wie eine App benutzen."),
+       ("Läuft das auf iPhone und Android?",
+        "Ja. Es läuft in jedem Handy-Browser, und über Safari oder Chrome lässt es sich zum Startbildschirm hinzufügen und wie eine App öffnen. Aus einem Store muss nichts installiert werden.")],
   foot_src="Open Source", foot_link="Quellcode auf GitHub",
   trademark="UNO ist eine eingetragene Marke von Mattel. Dies ist eine unabhängige Punktetabelle ohne Verbindung zu Mattel.",
 )
@@ -155,8 +170,8 @@ L["de"] = dict(
 L["es"] = dict(
   h1="Marcador de UNO",
   dir="es", label="ES", native="Español", locale="es_ES",
-  title="Marcador de UNO — Contador de puntos para 4 jugadores",
-  desc="Marcador de UNO online para 4 jugadores. Toca las cartas que quedan en la mano y suma solo — rondas, clasificación y el camino a 500 en una pantalla. Gratis.",
+  title="Marcador de UNO — Contador de puntos y calculadora gratis online",
+  desc="Marcador de UNO gratis para 4 jugadores. Toca las cartas que quedan y suma los puntos solo: rondas, clasificación y la carrera a 500 en una pantalla.",
   lead="Marcador para partidas de UNO a cuatro. Toca las cartas que quedan en la mano y deja que sume él.",
   og_tagline="Toca las cartas que quedan<br>y deja que sume él.",
   noscript="El marcador necesita JavaScript para funcionar. Aun así puedes leer abajo las reglas de puntuación del UNO.",
@@ -175,6 +190,7 @@ L["es"] = dict(
   rule2_h3="2. Cada uno suma su mano — la regla de casa habitual",
   rule2_p="Aquí nadie puntúa con las cartas ajenas: cada jugador anota en <strong>su propia casilla</strong> lo que le ha quedado en la mano, y quien se ha quedado sin cartas suma cero. El primero en pasar el límite queda fuera y gana la <strong>puntuación más baja</strong>. Ese número no es una meta sino una línea de peligro, y la barra de cada carta se llena en consecuencia.",
   how_h2="Cómo se usa",
+  how_intro="Sustituye a la hoja de puntuación de UNO en papel: las mismas columnas, una por jugador, pero las sumas las hace él.",
   how_steps=["Toca los nombres de las cartas y escribe los jugadores.",
              "Elige la regla de recuento y el límite de puntos — 500 por defecto.",
              "Al acabar la ronda, toca <strong>al jugador que la terminó</strong>.",
@@ -182,7 +198,9 @@ L["es"] = dict(
              "<strong>“Guardar ronda”</strong> — los puntos pasan a las cartas y al historial."],
   how_p="¿Ronda mal anotada? La <strong>×</strong> del historial la borra y todos los totales se recalculan al instante. Cuando alguien cruza el límite la partida termina sola y anuncia al ganador.",
   faq_h2="Preguntas frecuentes",
-  faq=[("¿Hasta cuántos puntos se juega al UNO?",
+  faq=[("¿Cómo se cuentan los puntos en el UNO?",
+        "Al terminar la ronda, cada carta que sigue en una mano vale puntos: las numéricas su número, Salta, Cambio de sentido y Roba dos 20 cada una, Comodín y Comodín +4 50 cada una. Con la regla oficial, quien se quedó sin cartas se lleva todos esos puntos; con la regla de casa habitual, cada uno anota los de su propia mano. La partida llega hasta 500 puntos."),
+       ("¿Hasta cuántos puntos se juega al UNO?",
         "La regla oficial termina la partida en 500 puntos. También son comunes las reglas de casa de 200 o 300 — escribe vuestro número en la casilla “Límite” y la clasificación y la pantalla final se ajustan."),
        ("¿Cuántos puntos vale un comodín en UNO?",
         "El Comodín y el Comodín +4 valen 50 puntos cada uno. Salta, Cambio de sentido y Roba dos valen 20, y las cartas numéricas su número impreso."),
@@ -193,12 +211,30 @@ L["es"] = dict(
        ("¿Para cuántos jugadores es?",
         "Este marcador está hecho para 4 jugadores — la mesa en la que más se juega al UNO."),
        ("¿Es gratis? ¿Hace falta cuenta?",
-        "Es gratis y sin cuenta. Abres la página y a jugar; en el móvil puedes añadirla a la pantalla de inicio y usarla como una app.")],
+        "Es gratis y sin cuenta. Abres la página y a jugar; en el móvil puedes añadirla a la pantalla de inicio y usarla como una app."),
+       ("¿Funciona en iPhone y Android?",
+        "Sí. Funciona en cualquier navegador del móvil, y desde Safari o Chrome puedes añadirlo a la pantalla de inicio para abrirlo como una app. No hay que instalar nada de ninguna tienda.")],
   foot_src="Código abierto", foot_link="Ver el código en GitHub",
   trademark="UNO es una marca registrada de Mattel. Este es un marcador independiente sin relación con Mattel.",
 )
 
 ORDER = ["en", "tr", "de", "es"]
+
+# One small card per row of the values table. Decorative: the row text carries
+# the meaning, so the glyphs are hidden from assistive tech.
+SKIP_SVG = ('<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.2" fill="none" '
+            'stroke="currentColor" stroke-width="2.6"/><path d="M5.6 14.4 14.4 5.6" stroke="currentColor" '
+            'stroke-width="2.6" stroke-linecap="round"/></svg>')
+REVERSE_SVG = ('<svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">'
+               '<path d="M3 7.5h9.5V4l4.5 5-4.5 5v-3.5H3z"/><path d="M17 14.5H7.5V18L3 13l4.5-5v3.5H17z" opacity=".55"/></svg>')
+GLYPHS = [
+  '<span class="cg" style="--g:var(--c4)" aria-hidden="true"><i>7</i></span>',
+  '<span class="cg" style="--g:var(--c1)" aria-hidden="true"><i>%s</i></span>' % SKIP_SVG,
+  '<span class="cg" style="--g:var(--c3)" aria-hidden="true"><i>%s</i></span>' % REVERSE_SVG,
+  '<span class="cg" style="--g:var(--c2)" aria-hidden="true"><i>+2</i></span>',
+  '<span class="cg wild" aria-hidden="true"><i></i></span>',
+  '<span class="cg wild" aria-hidden="true"><i>+4</i></span>',
+]
 FONTS = ("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800"
          "&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap")
 
@@ -226,14 +262,18 @@ def build(code):
             rel(o), o, o, ' aria-current="page"' if o == code else "", L[o]["label"])
         for o in ORDER)
 
-    rows = "".join("<tr><td>%s</td><td>%s</td></tr>" % r for r in c["cards_rows"])
+    rows = "".join("<tr><td>%s%s</td><td>%s</td></tr>" % (GLYPHS[k], r[0], r[1])
+                   for k, r in enumerate(c["cards_rows"]))
     steps = "".join("<li>%s</li>" % s for s in c["how_steps"])
-    faq_html = "\n".join("        <h3>%s</h3>\n        <p>%s</p>" % qa for qa in c["faq"])
+    faq_html = "\n".join("        <div class=\"qa\"><h3>%s</h3>\n        <p>%s</p></div>" % qa for qa in c["faq"])
 
     ld = json.dumps([
       {"@context":"https://schema.org","@type":"WebApplication","name":c["h1"],
        "alternateName":"UNO Scoreboard","url":url,"applicationCategory":"GameApplication","operatingSystem":"Web",
        "inLanguage":code,"description":c["desc"],
+       "image":SITE + "og-%s.png" % code,"screenshot":SITE + "og-%s.png" % code,
+       "isAccessibleForFree":True,"browserRequirements":"Requires JavaScript",
+       "dateModified":LASTMOD,
        "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
        "author":{"@type":"Person","name":AUTHOR,"url":AUTHOR_URL}},
       {"@context":"https://schema.org","@type":"FAQPage","inLanguage":code,
@@ -267,6 +307,7 @@ def build(code):
 <meta property="og:image" content="{site}{ogfile}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{h1}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
@@ -277,6 +318,8 @@ def build(code):
 <link rel="icon" href="{base}icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="{base}apple-touch-icon.png">
 <link rel="manifest" href="{base}assets/manifest-{code}.webmanifest">
+<meta name="application-name" content="UNO Scoreboard">
+<meta name="apple-mobile-web-app-title" content="UNO">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -323,6 +366,7 @@ def build(code):
 
     <section id="how">
       <h2>{how_h2}</h2>
+      <p>{how_intro}</p>
       <ol>{steps}</ol>
       <p>{how_p}</p>
     </section>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>UNO Scoreboard — Online Score Tracker for 4 Players</title>
-<meta name="description" content="Online UNO scoreboard for 4 players. Tap the cards left in a hand and it adds them up — rounds, standings and the run to 500 on one screen. Free, no sign-up.">
+<title>UNO Scoreboard — Free Online Score Tracker & Points Calculator</title>
+<meta name="description" content="Free UNO scoreboard for 4 players. Tap the cards left in a hand and it adds the points — rounds, standings and the race to 500 on one screen. No sign-up.">
 <link rel="canonical" href="https://mucahitgurbuz.github.io/uno-puan-masasi/">
 <link rel="alternate" hreflang="en" href="https://mucahitgurbuz.github.io/uno-puan-masasi/">
 <link rel="alternate" hreflang="tr" href="https://mucahitgurbuz.github.io/uno-puan-masasi/tr/">
@@ -20,15 +20,16 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="UNO Scoreboard">
-<meta property="og:title" content="UNO Scoreboard — Online Score Tracker for 4 Players">
-<meta property="og:description" content="Online UNO scoreboard for 4 players. Tap the cards left in a hand and it adds them up — rounds, standings and the run to 500 on one screen. Free, no sign-up.">
+<meta property="og:title" content="UNO Scoreboard — Free Online Score Tracker & Points Calculator">
+<meta property="og:description" content="Free UNO scoreboard for 4 players. Tap the cards left in a hand and it adds the points — rounds, standings and the race to 500 on one screen. No sign-up.">
 <meta property="og:url" content="https://mucahitgurbuz.github.io/uno-puan-masasi/">
 <meta property="og:image" content="https://mucahitgurbuz.github.io/uno-puan-masasi/og-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UNO Scoreboard">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="UNO Scoreboard — Online Score Tracker for 4 Players">
-<meta name="twitter:description" content="Online UNO scoreboard for 4 players. Tap the cards left in a hand and it adds them up — rounds, standings and the run to 500 on one screen. Free, no sign-up.">
+<meta name="twitter:title" content="UNO Scoreboard — Free Online Score Tracker & Points Calculator">
+<meta name="twitter:description" content="Free UNO scoreboard for 4 players. Tap the cards left in a hand and it adds the points — rounds, standings and the race to 500 on one screen. No sign-up.">
 <meta name="twitter:image" content="https://mucahitgurbuz.github.io/uno-puan-masasi/og-en.png">
 <meta name="twitter:creator" content="@Sosyal_Muhendis">
 
@@ -36,6 +37,8 @@
 <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="assets/manifest-en.webmanifest">
+<meta name="application-name" content="UNO Scoreboard">
+<meta name="apple-mobile-web-app-title" content="UNO">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,7 +55,12 @@
     "applicationCategory": "GameApplication",
     "operatingSystem": "Web",
     "inLanguage": "en",
-    "description": "Online UNO scoreboard for 4 players. Tap the cards left in a hand and it adds them up — rounds, standings and the run to 500 on one screen. Free, no sign-up.",
+    "description": "Free UNO scoreboard for 4 players. Tap the cards left in a hand and it adds the points — rounds, standings and the race to 500 on one screen. No sign-up.",
+    "image": "https://mucahitgurbuz.github.io/uno-puan-masasi/og-en.png",
+    "screenshot": "https://mucahitgurbuz.github.io/uno-puan-masasi/og-en.png",
+    "isAccessibleForFree": true,
+    "browserRequirements": "Requires JavaScript",
+    "dateModified": "2026-09-04",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -69,6 +77,14 @@
     "@type": "FAQPage",
     "inLanguage": "en",
     "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do you keep score in UNO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When a round ends, every card still in a hand is worth points: 0–9 at face value, Skip, Reverse and Draw Two 20 each, Wild and Wild Draw Four 50 each. Under the official rule the player who went out collects all of it; under the common house rule everyone writes down their own. The game runs to 500 points."
+        }
+      },
       {
         "@type": "Question",
         "name": "How many points does a game of UNO go to?",
@@ -116,6 +132,14 @@
           "@type": "Answer",
           "text": "It is free and needs no account. Open the page and play; on a phone you can add it to your home screen and use it like an app."
         }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work on iPhone and Android?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It runs in any phone browser, and from Safari or Chrome you can add it to your home screen and open it like an app. Nothing to install from a store."
+        }
       }
     ]
   }
@@ -142,7 +166,7 @@
       <p>What decides a round is the cards <strong>still in everyone's hands</strong> when it ends. The official UNO values:</p>
       <table>
         <thead><tr><th scope="col">Card</th><th scope="col">Points</th></tr></thead>
-        <tbody><tr><td>Number cards 0 – 9</td><td>Face value</td></tr><tr><td>Skip</td><td>20</td></tr><tr><td>Reverse</td><td>20</td></tr><tr><td>Draw Two</td><td>20</td></tr><tr><td>Wild</td><td>50</td></tr><tr><td>Wild Draw Four</td><td>50</td></tr></tbody>
+        <tbody><tr><td><span class="cg" style="--g:var(--c4)" aria-hidden="true"><i>7</i></span>Number cards 0 – 9</td><td>Face value</td></tr><tr><td><span class="cg" style="--g:var(--c1)" aria-hidden="true"><i><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M5.6 14.4 14.4 5.6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></i></span>Skip</td><td>20</td></tr><tr><td><span class="cg" style="--g:var(--c3)" aria-hidden="true"><i><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M3 7.5h9.5V4l4.5 5-4.5 5v-3.5H3z"/><path d="M17 14.5H7.5V18L3 13l4.5-5v3.5H17z" opacity=".55"/></svg></i></span>Reverse</td><td>20</td></tr><tr><td><span class="cg" style="--g:var(--c2)" aria-hidden="true"><i>+2</i></span>Draw Two</td><td>20</td></tr><tr><td><span class="cg wild" aria-hidden="true"><i></i></span>Wild</td><td>50</td></tr><tr><td><span class="cg wild" aria-hidden="true"><i>+4</i></span>Wild Draw Four</td><td>50</td></tr></tbody>
       </table>
       <p>Hit <strong>“Count cards”</strong> and these values come up as a keypad: tap each card left in a hand and the total builds itself, so nobody has to add up a fistful of cards in their head.</p>
     </section>
@@ -159,24 +183,29 @@
 
     <section id="how">
       <h2>How to use it</h2>
+      <p>It replaces the paper UNO score sheet: the same columns, one per player, but the adding is done for you.</p>
       <ol><li>Tap the names on the cards to enter the players.</li><li>Pick the scoring rule and the point limit — 500 by default.</li><li>When a round ends, tap <strong>the player who went out</strong>.</li><li>Type what the others are holding, or tap <strong>“Count cards”</strong> and count it out card by card.</li><li><strong>“Save round”</strong> — the points land on the cards and in the round history.</li></ol>
       <p>Got a round wrong? The <strong>×</strong> in the round history removes it and every total recalculates on the spot. When someone crosses the limit the game ends by itself and names the winner.</p>
     </section>
 
     <section id="faq">
       <h2>Frequently asked questions</h2>
-        <h3>How many points does a game of UNO go to?</h3>
-        <p>The official rule ends the game at 500. House rules of 200 or 300 are common too — put whatever number you play to in the “Limit” box and the standings and end screen follow it.</p>
-        <h3>How many points is a Wild card in UNO?</h3>
-        <p>Wild and Wild Draw Four are both 50 points. Skip, Reverse and Draw Two are 20 each, and number cards count their face value.</p>
-        <h3>Do the scores survive closing the page?</h3>
-        <p>Yes. Scores are kept in your browser, so closing the tab and coming back on the same device picks the game up where you left it.</p>
-        <h3>Can I fix a round I entered wrong?</h3>
-        <p>Yes. The × button in the round history deletes that round and every total recalculates immediately. You can rename players mid-game too.</p>
-        <h3>How many players does it handle?</h3>
-        <p>This scoreboard is built for 4 players — the table UNO is most often played at.</p>
-        <h3>Is it free? Do I need an account?</h3>
-        <p>It is free and needs no account. Open the page and play; on a phone you can add it to your home screen and use it like an app.</p>
+        <div class="qa"><h3>How do you keep score in UNO?</h3>
+        <p>When a round ends, every card still in a hand is worth points: 0–9 at face value, Skip, Reverse and Draw Two 20 each, Wild and Wild Draw Four 50 each. Under the official rule the player who went out collects all of it; under the common house rule everyone writes down their own. The game runs to 500 points.</p></div>
+        <div class="qa"><h3>How many points does a game of UNO go to?</h3>
+        <p>The official rule ends the game at 500. House rules of 200 or 300 are common too — put whatever number you play to in the “Limit” box and the standings and end screen follow it.</p></div>
+        <div class="qa"><h3>How many points is a Wild card in UNO?</h3>
+        <p>Wild and Wild Draw Four are both 50 points. Skip, Reverse and Draw Two are 20 each, and number cards count their face value.</p></div>
+        <div class="qa"><h3>Do the scores survive closing the page?</h3>
+        <p>Yes. Scores are kept in your browser, so closing the tab and coming back on the same device picks the game up where you left it.</p></div>
+        <div class="qa"><h3>Can I fix a round I entered wrong?</h3>
+        <p>Yes. The × button in the round history deletes that round and every total recalculates immediately. You can rename players mid-game too.</p></div>
+        <div class="qa"><h3>How many players does it handle?</h3>
+        <p>This scoreboard is built for 4 players — the table UNO is most often played at.</p></div>
+        <div class="qa"><h3>Is it free? Do I need an account?</h3>
+        <p>It is free and needs no account. Open the page and play; on a phone you can add it to your home screen and use it like an app.</p></div>
+        <div class="qa"><h3>Does it work on iPhone and Android?</h3>
+        <p>Yes. It runs in any phone browser, and from Safari or Chrome you can add it to your home screen and open it like an app. Nothing to install from a store.</p></div>
     </section>
   </article>
 </main>

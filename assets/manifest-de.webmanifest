@@ -1,7 +1,7 @@
 {
   "name": "UNO Scoreboard",
   "short_name": "UNO",
-  "description": "Online-Punktetabelle für UNO zu viert. Tippe die Restkarten an, gezählt wird von selbst — Runden, Rangliste und der Weg zu 500 auf einem Bildschirm. Kostenlos.",
+  "description": "Kostenlose UNO-Punktetabelle für 4 Spieler. Restkarten antippen, die Punkte zählt sie selbst — Runden, Rangliste und der Weg zu 500 auf einem Bildschirm.",
   "lang": "de",
   "dir": "ltr",
   "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/de/",

@@ -1,7 +1,7 @@
 {
   "name": "UNO Scoreboard",
   "short_name": "UNO",
-  "description": "Marcador de UNO online para 4 jugadores. Toca las cartas que quedan en la mano y suma solo — rondas, clasificación y el camino a 500 en una pantalla. Gratis.",
+  "description": "Marcador de UNO gratis para 4 jugadores. Toca las cartas que quedan y suma los puntos solo: rondas, clasificación y la carrera a 500 en una pantalla.",
   "lang": "es",
   "dir": "ltr",
   "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/es/",

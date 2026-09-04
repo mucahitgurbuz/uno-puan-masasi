@@ -1,7 +1,7 @@
 {
   "name": "UNO Scoreboard",
   "short_name": "UNO",
-  "description": "4 kişilik UNO için online puan tablosu. Elde kalan kartlara dokun, toplamı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Ücretsiz, üyeliksiz.",
+  "description": "4 kişilik UNO için ücretsiz online puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.",
   "lang": "tr",
   "dir": "ltr",
   "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/",
