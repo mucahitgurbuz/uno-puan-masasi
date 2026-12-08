@@ -1,15 +1,16 @@
 {
-  "name": "UNO Scoreboard",
-  "short_name": "UNO",
-  "description": "Kostenlose UNO-Punktetabelle für 4 Spieler. Restkarten antippen, die Punkte zählt sie selbst — Runden, Rangliste und der Weg zu 500 auf einem Bildschirm.",
+  "id": "https://mucahitgurbuz.github.io/uno-puan-masasi/de/",
+  "name": "UNO Punktezähler",
+  "short_name": "UNO Punkte",
+  "description": "Kostenloser UNO-Punktezähler für 4 Spieler. Restkarten antippen, die Punkte rechnet er selbst – mit Rundenverlauf und Rangliste bis 500. Ohne Anmeldung.",
   "lang": "de",
   "dir": "ltr",
   "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/de/",
   "scope": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#131019",
-  "theme_color": "#131019",
+  "orientation": "any",
+  "background_color": "#17141F",
+  "theme_color": "#17141F",
   "categories": [
     "games",
     "utilities"

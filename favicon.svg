@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UNO Puan Masası">
-  <rect width="64" height="64" rx="14" fill="#131019"/>
-  <circle cx="22" cy="22" r="8.5" fill="#E4353C"/>
-  <circle cx="42" cy="22" r="8.5" fill="#EFAE1A"/>
-  <circle cx="22" cy="42" r="8.5" fill="#1FA35C"/>
-  <circle cx="42" cy="42" r="8.5" fill="#2A79D4"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UNO Scoreboard"><path fill="#E0262D" d="M15 0h17v32H0V15A15 15 0 0 1 15 0z"/><path fill="#F7B500" d="M32 0h17a15 15 0 0 1 15 15v17H32z"/><path fill="#1668C9" d="M0 32h32v32H15A15 15 0 0 1 0 49z"/><path fill="#1A9A52" d="M32 32h32v17a15 15 0 0 1-15 15H32z"/><ellipse cx="33.5" cy="33.5" rx="23.5" ry="15" fill="#17141F" transform="rotate(-24 33.5 33.5)"/><ellipse cx="32" cy="32" rx="23.5" ry="15" fill="#fff" transform="rotate(-24 32 32)"/><path fill="#17141F" d="M27 27.5l7-5.5h3.2l-3.6 20h-6l2.6-14.2-4.2 3.1z"/></svg>

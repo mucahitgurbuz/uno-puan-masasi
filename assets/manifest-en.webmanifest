@@ -1,15 +1,16 @@
 {
+  "id": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
   "name": "UNO Scoreboard",
-  "short_name": "UNO",
-  "description": "Free UNO scoreboard for 4 players. Tap the cards left in a hand and it adds the points — rounds, standings and the race to 500 on one screen. No sign-up.",
+  "short_name": "UNO Score",
+  "description": "Free UNO score keeper for 4 players. Tap the cards left in each hand and it adds the points, tracks every round and shows who's closest to 500. No sign-up.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
   "scope": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#131019",
-  "theme_color": "#131019",
+  "orientation": "any",
+  "background_color": "#17141F",
+  "theme_color": "#17141F",
   "categories": [
     "games",
     "utilities"

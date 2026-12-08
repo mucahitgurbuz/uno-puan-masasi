@@ -3,219 +3,379 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama ve Skor Takibi</title>
-<meta name="description" content="4 kişilik UNO için ücretsiz online puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.">
+<title>UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama</title>
+<meta name="description" content="4 kişilik UNO için ücretsiz puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.">
 <link rel="canonical" href="https://mucahitgurbuz.github.io/uno-puan-masasi/tr/">
 <link rel="alternate" hreflang="en" href="https://mucahitgurbuz.github.io/uno-puan-masasi/">
 <link rel="alternate" hreflang="tr" href="https://mucahitgurbuz.github.io/uno-puan-masasi/tr/">
 <link rel="alternate" hreflang="de" href="https://mucahitgurbuz.github.io/uno-puan-masasi/de/">
 <link rel="alternate" hreflang="es" href="https://mucahitgurbuz.github.io/uno-puan-masasi/es/">
 <link rel="alternate" hreflang="x-default" href="https://mucahitgurbuz.github.io/uno-puan-masasi/">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="google-site-verification" content="--69Ku6Po7zBazGgv_LEvgv2dXKL4c4W4TKJ2RplYC0">
 <meta name="author" content="Mücahit Gürbüz">
-<meta name="theme-color" content="#EFEEF4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#131019" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#17141F" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1926" media="(prefers-color-scheme: dark)">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
 <meta property="og:site_name" content="UNO Scoreboard">
-<meta property="og:title" content="UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama ve Skor Takibi">
-<meta property="og:description" content="4 kişilik UNO için ücretsiz online puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.">
+<meta property="og:title" content="UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama">
+<meta property="og:description" content="4 kişilik UNO için ücretsiz puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.">
 <meta property="og:url" content="https://mucahitgurbuz.github.io/uno-puan-masasi/tr/">
 <meta property="og:image" content="https://mucahitgurbuz.github.io/uno-puan-masasi/og-tr.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="UNO Puan Masası">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama ve Skor Takibi">
-<meta name="twitter:description" content="4 kişilik UNO için ücretsiz online puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.">
+<meta name="twitter:title" content="UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama">
+<meta name="twitter:description" content="4 kişilik UNO için ücretsiz puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.">
 <meta name="twitter:image" content="https://mucahitgurbuz.github.io/uno-puan-masasi/og-tr.png">
+<meta name="twitter:image:alt" content="UNO Puan Masası">
 <meta name="twitter:creator" content="@Sosyal_Muhendis">
 
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-48.png" sizes="48x48" type="image/png">
 <link rel="icon" href="../icon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../assets/manifest-tr.webmanifest">
-<meta name="application-name" content="UNO Scoreboard">
-<meta name="apple-mobile-web-app-title" content="UNO">
+<meta name="application-name" content="UNO Puan Masası">
+<meta name="apple-mobile-web-app-title" content="UNO Puan">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="preload" href="../assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/rubik-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/app.css">
 <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "UNO Puan Masası",
-    "alternateName": "UNO Scoreboard",
-    "url": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Web",
-    "inLanguage": "tr",
-    "description": "4 kişilik UNO için ücretsiz online puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.",
-    "image": "https://mucahitgurbuz.github.io/uno-puan-masasi/og-tr.png",
-    "screenshot": "https://mucahitgurbuz.github.io/uno-puan-masasi/og-tr.png",
-    "isAccessibleForFree": true,
-    "browserRequirements": "Requires JavaScript",
-    "dateModified": "2026-09-04",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "EUR"
-    },
-    "author": {
-      "@type": "Person",
-      "name": "Mücahit Gürbüz",
-      "url": "https://mucahitgurbuz.dev"
-    }
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "inLanguage": "tr",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "UNO’da puan nasıl hesaplanır?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Tur bittiğinde oyuncuların elinde kalan her kart puan sayılır: 0–9 kartları üzerindeki sayı kadar, Pas, Yön Değiştir ve +2 Çek 20’şer, Joker ve +4 Joker 50’şer puan. Resmî kuralda turu bitiren oyuncu bu puanların hepsini alır; yaygın ev kuralında ise herkes kendi elinde kalanı kendi hanesine yazar. Oyun 500 puana kadar sürer."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "UNO kaç puana kadar oynanır?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Resmî kuralda oyun 500 puanda biter. Ev kurallarında 200 veya 300 de yaygındır; tablodaki “Sınır” kutusuna istediğin sayıyı yazabilirsin, sıralama ve bitiş ekranı ona göre çalışır."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "UNO’da Joker kaç puan?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Joker ve +4 Joker’in ikisi de 50 puandır. Pas, Yön Değiştir ve +2 Çek kartları 20’şer puan; sayı kartları ise üzerlerindeki değer kadar sayılır."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Puanlar sayfayı kapatınca kaybolur mu?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Hayır. Puanlar tarayıcının kendi hafızasında tutulur; sekmeyi kapatıp aynı cihazdan geri döndüğünde oyun kaldığı yerden devam eder."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Yanlış girdiğim turu düzeltebilir miyim?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Evet. Tur geçmişindeki × düğmesi o turu siler ve bütün toplamlar anında yeniden hesaplanır. Oyuncu adlarını da oyunun ortasında değiştirebilirsin."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Kaç kişi oynayabilir?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Bu tablo 4 oyuncu için tasarlandı — UNO’nun en yaygın oynandığı masa düzeni."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Ücretsiz mi, üyelik gerekiyor mu?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Tamamen ücretsiz ve üyeliksiz. Sayfayı açman yeterli; telefonda ana ekrana ekleyip uygulama gibi de kullanabilirsin."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "iPhone ve Android’de çalışıyor mu?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Evet. Her telefon tarayıcısında çalışır; Safari ya da Chrome’dan ana ekrana ekleyip uygulama gibi açabilirsin. Mağazadan bir şey indirmen gerekmez."
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/#website",
+      "url": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
+      "name": "UNO Scoreboard",
+      "alternateName": [
+        "UNO Puan Masası",
+        "UNO Punktezähler",
+        "Marcador de UNO"
+      ],
+      "inLanguage": [
+        "en",
+        "tr",
+        "de",
+        "es"
+      ],
+      "publisher": {
+        "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/#author"
       }
-    ]
-  }
-]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/#author",
+      "name": "Mücahit Gürbüz",
+      "url": "https://mucahitgurbuz.dev",
+      "sameAs": [
+        "https://github.com/mucahitgurbuz",
+        "https://x.com/Sosyal_Muhendis"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/#webpage",
+      "url": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/",
+      "name": "UNO Puan Tablosu — Ücretsiz Online Puan Hesaplama",
+      "description": "4 kişilik UNO için ücretsiz puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.",
+      "inLanguage": "tr",
+      "isPartOf": {
+        "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/#website"
+      },
+      "about": {
+        "@type": "Game",
+        "name": "UNO",
+        "sameAs": "https://en.wikipedia.org/wiki/Uno_(card_game)"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://mucahitgurbuz.github.io/uno-puan-masasi/og-tr.png",
+        "width": 1200,
+        "height": 630
+      },
+      "mainEntity": {
+        "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/#app"
+      },
+      "author": {
+        "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/#author"
+      },
+      "datePublished": "2026-08-23",
+      "dateModified": "2026-12-08"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/#app",
+      "name": "UNO Puan Masası",
+      "alternateName": "UNO Scoreboard",
+      "url": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Score keeper",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "tr",
+      "description": "4 kişilik UNO için ücretsiz puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.",
+      "image": "https://mucahitgurbuz.github.io/uno-puan-masasi/og-tr.png",
+      "screenshot": "https://mucahitgurbuz.github.io/uno-puan-masasi/og-tr.png",
+      "featureList": [
+        "Kart sayacı: elde kalan kartlara dokun, puan kendiliğinden toplansın",
+        "Standart ve alternatif UNO sayım kuralları",
+        "Ayarlanabilir hedef: 500, 300, 200 ya da istediğin sayı",
+        "Geri alınabilir tur geçmişi",
+        "Masaya göstermek için tam ekran puan tablosu",
+        "Türkçe, İngilizce, Almanca ve İspanyolca"
+      ],
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/#author"
+      },
+      "dateModified": "2026-12-08"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/#faq",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "UNO’da puan nasıl hesaplanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tur bittiğinde oyuncuların elinde kalan her kart puan sayılır: 0–9 kartları üzerindeki sayı kadar, Pas, Yön Değiştir ve +2 Çek 20’şer, Joker ve +4 Joker 50’şer puan. Standart kuralda turu bitiren oyuncu bu puanların hepsini alır; alternatif kuralda ise herkes kendi elinde kalanı kendi hanesine yazar. Oyun 500 puana kadar sürer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "UNO kaç puana kadar oynanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Resmî kurallarda oyun 500 puanda biter. Daha kısa oyunlar için 200 ya da 300 de yaygındır; kaç puana oynuyorsanız “Oyuncular ve kurallar” bölümüne yaz, sıralama ve oyunun bitişi ona göre çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "UNO’da Joker kaç puan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Joker ve +4 Joker’in ikisi de 50 puandır. Pas, Yön Değiştir ve +2 Çek kartları 20’şer puan; sayı kartları ise üzerlerindeki değer kadar sayılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "El Değiştirme Jokeri ve boş Joker kaç puan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Güncel kural kâğıtlarının çoğunda El Değiştirme Jokeri ve üzerine kural yazılabilen boş Jokerler 40’ar puandır. Bazı baskılarda 50 yazar; kutundan çıkan kâğıda bak. Kart sayacında bu kartlar için 40 puanlık bir tuş var."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "UNO’yu en yüksek puan mı kazanır, en düşük puan mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sayım kuralına bağlı. Standart sayımda puanı turu bitiren oyuncu topladığı için 500’e ilk ulaşan, yani en yüksek puanlı oyuncu kazanır. Alternatif sayımda herkes kendi elinde kalanı yazar; biri 500’e ulaştığında en düşük puanlı oyuncu kazanır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puanlar sayfayı kapatınca kaybolur mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Puanlar tarayıcının kendi hafızasında tutulur; sekmeyi kapatıp aynı cihazdan geri döndüğünde oyun kaldığı yerden devam eder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yanlış girdiğim turu düzeltebilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Kaydettikten hemen sonra Geri al düğmesine dokunabilir ya da tur geçmişindeki × ile istediğin turu silebilirsin; bütün toplamlar anında yeniden hesaplanır. Oyuncu adlarını da oyunun ortasında değiştirebilirsin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kaç kişi oynayabilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu tablo 4 oyuncu için tasarlandı — UNO’nun en yaygın oynandığı masa düzeni."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ücretsiz mi, üyelik gerekiyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tamamen ücretsiz ve üyeliksiz. Sayfayı açman yeterli; telefonda ana ekrana ekleyip uygulama gibi de kullanabilirsin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone ve Android’de çalışıyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Her telefon tarayıcısında çalışır; Safari ya da Chrome’dan ana ekrana ekleyip uygulama gibi açabilirsin. Mağazadan bir şey indirmen gerekmez."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://mucahitgurbuz.github.io/uno-puan-masasi/tr/#howto",
+      "name": "Puan tablosu nasıl kullanılır?",
+      "inLanguage": "tr",
+      "description": "Kâğıt UNO puan cetvelinin yerini tutar: yine her oyuncuya bir sütun, ama toplama işini o yapar.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Oyuncular ve kurallar bölümünü aç, dört oyuncunun adını yaz; sayım kuralını ve kaç puana oynayacağınızı seç — varsayılan 500."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Tur bitince Turu yaz düğmesine dokun."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "Turu bitiren oyuncuya dokun."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "text": "Diğer üç oyuncu için elde kalan kartlara tek tek dokun — toplamı zaten hesapladıysan doğrudan yaz."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "text": "Turu kaydet düğmesine dokun. Puanlar kartlara ve tur geçmişine işlenir."
+        }
+      ]
+    }
+  ]
+}
 </script>
 </head>
 <body>
+<a class="skip" href="#board">Puan tablosuna geç</a>
 
-<div class="langbar"><nav class="langs" aria-label="Language"><a href="../" hreflang="en" lang="en">EN</a><a href="../tr/" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="../de/" hreflang="de" lang="de">DE</a><a href="../es/" hreflang="es" lang="es">ES</a></nav></div>
+<main>
+  <div class="appzone">
+    <div class="band">
+      <header class="wrap top">
+        <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><path fill="#E0262D" d="M15 0h17v32H0V15A15 15 0 0 1 15 0z"/><path fill="#F7B500" d="M32 0h17a15 15 0 0 1 15 15v17H32z"/><path fill="#1668C9" d="M0 32h32v32H15A15 15 0 0 1 0 49z"/><path fill="#1A9A52" d="M32 32h32v17a15 15 0 0 1-15 15H32z"/><ellipse cx="33.5" cy="33.5" rx="23.5" ry="15" fill="#17141F" transform="rotate(-24 33.5 33.5)"/><ellipse cx="32" cy="32" rx="23.5" ry="15" fill="#fff" transform="rotate(-24 32 32)"/><path fill="#17141F" d="M27 27.5l7-5.5h3.2l-3.6 20h-6l2.6-14.2-4.2 3.1z"/></svg><h1>UNO Puan Masası</h1></div>
+        <nav class="langs" aria-label="Dil"><a href="../" hreflang="en" lang="en" title="English">EN</a><a href="../tr/" hreflang="tr" lang="tr" title="Türkçe" aria-current="page">TR</a><a href="../de/" hreflang="de" lang="de" title="Deutsch">DE</a><a href="../es/" hreflang="es" lang="es" title="Español">ES</a></nav>
+      </header>
+      <div class="wrap">
+        <p class="lead">4 kişilik UNO’nun puan cetveli. Elde kalan kartlara dokun, toplamayı o yapsın.</p>
+        <noscript><style>#board,#rounds{display:none}</style><p class="noscript">Puan tablosunun çalışması için tarayıcında JavaScript’in açık olması gerekiyor. UNO puanlama kurallarını aşağıdan yine de okuyabilirsin.</p></noscript>
+        <section id="board" aria-label="Puanlar"></section>
+      </div>
+    </div>
+    <section id="rounds" class="wrap rounds" aria-label="Tur geçmişi"></section>
+  </div>
 
-<header class="hero">
-  <h1 data-static>UNO Puan Masası<span class="suitdots" aria-hidden="true"><i style="background:var(--i1)"></i><i style="background:var(--i2)"></i><i style="background:var(--i3)"></i><i style="background:var(--i4)"></i></span></h1>
-  <p class="lead">4 kişilik UNO için puan tablosu. Elde kalan kartlara tek tek dokun, toplamı kendisi hesaplasın.</p>
-</header>
+  <nav class="wrap toc" aria-label="Bu sayfada"><a href="#glance">Kısaca</a><a href="#cards">Kart puanları</a><a href="#rules">Sayım kuralları</a><a href="#how">Nasıl kullanılır</a><a href="#faq">Sık sorulanlar</a></nav>
 
-<noscript><div class="noscript"><p>Puan tablosunun çalışması için tarayıcında JavaScript’in açık olması gerekiyor. UNO puanlama kurallarını aşağıdan yine de okuyabilirsin.</p></div></noscript>
+  <article class="wrap guide">
+    <section id="glance" class="glance">
+      <h2>Kısaca UNO’da puanlama</h2>
+      <p>UNO’da tur, bir oyuncu elindeki son kartı attığında biter. Turu bitiren oyuncu <strong>diğerlerinin elinde kalan kartların puanını alır</strong>: sayı kartları üzerindeki sayı kadar, Pas, Yön Değiştir ve +2 Çek 20’şer, Joker ve +4 Joker 50’şer puandır. <strong>500 puana</strong> ilk ulaşan oyunu kazanır.</p>
+      <dl class="facts"><div><dt>Puanı kim alır</dt><dd>Turu bitiren oyuncu</dd></div><div><dt>Kart değerleri</dt><dd>0–9 üzerindeki sayı · aksiyon kartları 20 · Jokerler 50</dd></div><div><dt>Oyun ne zaman biter</dt><dd>Biri 500 puana ulaşınca</dd></div></dl>
+    </section>
 
-<div id="app"></div>
-
-<main class="prose">
-  <article>
     <section id="cards">
       <h2>UNO kart puanları</h2>
-      <p>Bir tur bittiğinde puanı belirleyen şey, oyuncuların <strong>elinde kalan kartlardır</strong>. UNO’nun resmî kart değerleri şöyle:</p>
-      <table>
+      <p>Bir tur bittiğinde puanı belirleyen şey, oyuncuların <strong>elinde kalan kartlardır</strong>. Mattel’in resmî kurallarındaki kart değerleri şöyle:</p>
+      <div class="values-wrap"><table class="values">
         <thead><tr><th scope="col">Kart</th><th scope="col">Puan</th></tr></thead>
-        <tbody><tr><td><span class="cg" style="--g:var(--c4)" aria-hidden="true"><i>7</i></span>0 – 9 sayı kartları</td><td>Üzerindeki sayı</td></tr><tr><td><span class="cg" style="--g:var(--c1)" aria-hidden="true"><i><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M5.6 14.4 14.4 5.6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></i></span>Pas · Skip</td><td>20</td></tr><tr><td><span class="cg" style="--g:var(--c3)" aria-hidden="true"><i><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M3 7.5h9.5V4l4.5 5-4.5 5v-3.5H3z"/><path d="M17 14.5H7.5V18L3 13l4.5-5v3.5H17z" opacity=".55"/></svg></i></span>Yön Değiştir · Reverse</td><td>20</td></tr><tr><td><span class="cg" style="--g:var(--c2)" aria-hidden="true"><i>+2</i></span>+2 Çek · Draw Two</td><td>20</td></tr><tr><td><span class="cg wild" aria-hidden="true"><i></i></span>Joker · Wild</td><td>50</td></tr><tr><td><span class="cg wild" aria-hidden="true"><i>+4</i></span>+4 Joker · Wild Draw Four</td><td>50</td></tr></tbody>
-      </table>
-      <p><strong>“Kart say”</strong> düğmesine bastığında bu değerler tuş takımı olarak karşına çıkar: kartlara dokundukça toplam kendiliğinden birikir, kafadan hesap yapmana gerek kalmaz.</p>
+        <tbody><tr><td><span class="cg" style="--g:var(--c4)" aria-hidden="true"><i>7</i></span>0–9 sayı kartları</td><td class="word">Üzerindeki sayı</td></tr><tr><td><span class="cg" style="--g:var(--c1)" aria-hidden="true"><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M6.5 17.5l11-11"/></svg></i></span>Pas · Skip</td><td>20</td></tr><tr><td><span class="cg" style="--g:var(--c3)" aria-hidden="true"><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h13l-3.5-3.5M19 15H6l3.5 3.5"/></svg></i></span>Yön Değiştir · Reverse</td><td>20</td></tr><tr><td><span class="cg" style="--g:var(--c2)" aria-hidden="true"><i>+2</i></span>+2 Çek · Draw Two</td><td>20</td></tr><tr><td><span class="cg wild" aria-hidden="true"><i></i></span>Joker · Wild</td><td>50</td></tr><tr><td><span class="cg wild" aria-hidden="true"><i>+4</i></span>+4 Joker · Wild Draw Four</td><td>50</td></tr><tr><td><span class="cg wild" aria-hidden="true"><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v15l-3.5-3.5M17 20V5l3.5 3.5"/></svg></i></span>El Değiştirme Jokeri · boş Joker<small>Yalnızca yeni destelerde</small></td><td>40</td></tr></tbody>
+      </table></div>
+      <p>Yeni destelerde bir El Değiştirme Jokeri ile üzerine kendi kuralını yazabildiğin üç boş Joker bulunur. Çoğu kural kâğıdında bunlar <strong>40 puandır</strong>, bazı baskılarda 50 yazar — kutundan çıkan kâğıda bak. Puan tablosunda bu kartların hepsi birer tuştur: elde kalan kartlara dokundukça toplam kendiliğinden birikir.</p>
     </section>
 
     <section id="rules">
-      <h2>UNO’da puan nasıl tutulur? İki yaygın kural</h2>
-      <p>Masadan masaya değişen iki kural var ve ikisi de destekleniyor. Üstteki <strong>“Sayım”</strong> menüsünden hangisiyle oynadığını seçmen yeterli — sıralama, ilerleme çubuğu ve bitiş ekranı seçimine göre çalışır.</p>
-      <h3>1. Kazanan toplar — resmî UNO kuralı</h3>
-      <p>Turu ilk bitiren oyuncu, diğer üç oyuncunun elinde kalan bütün kartların puanını <strong>kendi hanesine</strong> yazar. Diğerleri o turdan puan almaz. 500 puana ilk ulaşan oyunu kazanır.</p>
-      <p class="example"><b>Örnek:</b> Turu sen bitirdin. Diğerlerinin elinde 30 puan, 25 puan ve bir +4 Joker ile 9’luk kart (59 puan) kaldı. O turdan <b>114 puan</b> alırsın.</p>
-      <h3>2. Herkes kendi elini yazar — yaygın ev kuralı</h3>
-      <p>Bu kuralda kimse başkasının kartından puan almaz: her oyuncu elinde kalanı <strong>kendi hanesine</strong> yazar, turu bitiren 0 alır. Sınırı ilk geçen oyuncu yanar ve oyunu <strong>en düşük puanlı</strong> oyuncu kazanır. Aynı sayı burada hedef değil, tehlike çizgisidir; kartlardaki çubuk da ona göre dolar.</p>
+      <h2>UNO’da puan nasıl tutulur? İki resmî yöntem</h2>
+      <p>Mattel’in kural kâğıdı puan tutmanın iki yolunu anlatır; bu tablo ikisini de destekler. Hangisiyle oynadığını <strong>Oyuncular ve kurallar</strong> bölümünden seç — sıralama, ilerleme çubukları ve oyunun bitişi seçimine göre çalışır.</p>
+      <div class="rules">
+        <div class="rule" style="--tagbg:var(--c1);--tagfg:#fff">
+          <span class="tag">Standart kural</span>
+          <h3>Kazanan toplar</h3>
+          <p>Turu bitiren oyuncu, diğer üç oyuncunun elinde kalan bütün kartların puanını <strong>kendi hanesine</strong> yazar. Diğerleri o turdan puan almaz. 500 puana ilk ulaşan oyunu kazanır.</p>
+          <p class="example"><b>Örnek:</b> Turu sen bitirdin. Diğerlerinin elinde 30 puan, 25 puan ve bir +4 Joker ile 9’luk kart (59 puan) kaldı. O turdan <b>114 puan</b> alırsın.</p>
+        </div>
+        <div class="rule" style="--tagbg:var(--c4);--tagfg:#fff">
+          <span class="tag">Alternatif kural</span>
+          <h3>Herkes kendi elini yazar</h3>
+          <p>Bu yöntemde kimse başkasının kartından puan almaz: her oyuncu elinde kalanı <strong>kendi hanesine</strong> yazar, turu bitiren 0 yazar. Biri 500 puana ulaştığında oyunu <strong>en düşük puanlı</strong> oyuncu kazanır. Bu sayı burada hedef değil, altında kalınması gereken çizgidir; kartlardaki çubuk da ona göre dolar.</p>
+          <p class="example"><b>Örnek:</b> Turu sen bitirdin, hanene 0 yazılır. Elinde bir Joker ile 7’lik kalan oyuncu kendi hanesine <b>57 puan</b> yazar — kimsenin istemediği puanlar.</p>
+        </div>
+      </div>
     </section>
 
     <section id="how">
-      <h2>Nasıl kullanılır?</h2>
+      <h2>Puan tablosu nasıl kullanılır?</h2>
       <p>Kâğıt UNO puan cetvelinin yerini tutar: yine her oyuncuya bir sütun, ama toplama işini o yapar.</p>
-      <ol><li>Kartlardaki isimlere dokunup oyuncu adlarını yaz.</li><li>Sayım kuralını ve puan sınırını seç — varsayılan 500.</li><li>Tur bitince <strong>turu bitiren oyuncuya</strong> dokun.</li><li>Diğerlerinin elinde kalanı ya doğrudan yaz ya da <strong>“Kart say”</strong> ile kartlara tek tek dokunarak saydır.</li><li><strong>“Turu kaydet”</strong> — puanlar kartlara ve tur geçmişine işlenir.</li></ol>
-      <p>Yanlış girdiğin bir turu tur geçmişindeki <strong>×</strong> ile silebilirsin; bütün toplamlar anında yeniden hesaplanır. Biri sınırı geçtiğinde oyun kendiliğinden biter ve kazananı söyler.</p>
+      <ol class="steps"><li><strong>Oyuncular ve kurallar</strong> bölümünü aç, dört oyuncunun adını yaz; sayım kuralını ve kaç puana oynayacağınızı seç — varsayılan 500.</li><li>Tur bitince <strong>Turu yaz</strong> düğmesine dokun.</li><li><strong>Turu bitiren oyuncuya</strong> dokun.</li><li>Diğer üç oyuncu için elde kalan kartlara tek tek dokun — toplamı zaten hesapladıysan doğrudan yaz.</li><li><strong>Turu kaydet</strong> düğmesine dokun. Puanlar kartlara ve tur geçmişine işlenir.</li></ol>
+      <p>Bir turu yanlış mı girdin? Kaydettikten hemen sonra <strong>Geri al</strong> düğmesine dokun ya da tur geçmişindeki <strong>×</strong> ile sil; bütün toplamlar anında yeniden hesaplanır. <strong>Herkese göster</strong>, ekranı masada elden ele dolaştırabileceğin tam ekran bir puan tablosuna çevirir. Biri hedefe ulaştığında oyun kendiliğinden biter ve kazananı söyler.</p>
     </section>
 
     <section id="faq">
       <h2>Sık sorulan sorular</h2>
-        <div class="qa"><h3>UNO’da puan nasıl hesaplanır?</h3>
-        <p>Tur bittiğinde oyuncuların elinde kalan her kart puan sayılır: 0–9 kartları üzerindeki sayı kadar, Pas, Yön Değiştir ve +2 Çek 20’şer, Joker ve +4 Joker 50’şer puan. Resmî kuralda turu bitiren oyuncu bu puanların hepsini alır; yaygın ev kuralında ise herkes kendi elinde kalanı kendi hanesine yazar. Oyun 500 puana kadar sürer.</p></div>
-        <div class="qa"><h3>UNO kaç puana kadar oynanır?</h3>
-        <p>Resmî kuralda oyun 500 puanda biter. Ev kurallarında 200 veya 300 de yaygındır; tablodaki “Sınır” kutusuna istediğin sayıyı yazabilirsin, sıralama ve bitiş ekranı ona göre çalışır.</p></div>
-        <div class="qa"><h3>UNO’da Joker kaç puan?</h3>
-        <p>Joker ve +4 Joker’in ikisi de 50 puandır. Pas, Yön Değiştir ve +2 Çek kartları 20’şer puan; sayı kartları ise üzerlerindeki değer kadar sayılır.</p></div>
-        <div class="qa"><h3>Puanlar sayfayı kapatınca kaybolur mu?</h3>
-        <p>Hayır. Puanlar tarayıcının kendi hafızasında tutulur; sekmeyi kapatıp aynı cihazdan geri döndüğünde oyun kaldığı yerden devam eder.</p></div>
-        <div class="qa"><h3>Yanlış girdiğim turu düzeltebilir miyim?</h3>
-        <p>Evet. Tur geçmişindeki × düğmesi o turu siler ve bütün toplamlar anında yeniden hesaplanır. Oyuncu adlarını da oyunun ortasında değiştirebilirsin.</p></div>
-        <div class="qa"><h3>Kaç kişi oynayabilir?</h3>
-        <p>Bu tablo 4 oyuncu için tasarlandı — UNO’nun en yaygın oynandığı masa düzeni.</p></div>
-        <div class="qa"><h3>Ücretsiz mi, üyelik gerekiyor mu?</h3>
-        <p>Tamamen ücretsiz ve üyeliksiz. Sayfayı açman yeterli; telefonda ana ekrana ekleyip uygulama gibi de kullanabilirsin.</p></div>
-        <div class="qa"><h3>iPhone ve Android’de çalışıyor mu?</h3>
-        <p>Evet. Her telefon tarayıcısında çalışır; Safari ya da Chrome’dan ana ekrana ekleyip uygulama gibi açabilirsin. Mağazadan bir şey indirmen gerekmez.</p></div>
+      <div class="faq">
+        <details><summary><h3>UNO’da puan nasıl hesaplanır?</h3></summary>
+        <p>Tur bittiğinde oyuncuların elinde kalan her kart puan sayılır: 0–9 kartları üzerindeki sayı kadar, Pas, Yön Değiştir ve +2 Çek 20’şer, Joker ve +4 Joker 50’şer puan. Standart kuralda turu bitiren oyuncu bu puanların hepsini alır; alternatif kuralda ise herkes kendi elinde kalanı kendi hanesine yazar. Oyun 500 puana kadar sürer.</p></details>
+        <details><summary><h3>UNO kaç puana kadar oynanır?</h3></summary>
+        <p>Resmî kurallarda oyun 500 puanda biter. Daha kısa oyunlar için 200 ya da 300 de yaygındır; kaç puana oynuyorsanız “Oyuncular ve kurallar” bölümüne yaz, sıralama ve oyunun bitişi ona göre çalışır.</p></details>
+        <details><summary><h3>UNO’da Joker kaç puan?</h3></summary>
+        <p>Joker ve +4 Joker’in ikisi de 50 puandır. Pas, Yön Değiştir ve +2 Çek kartları 20’şer puan; sayı kartları ise üzerlerindeki değer kadar sayılır.</p></details>
+        <details><summary><h3>El Değiştirme Jokeri ve boş Joker kaç puan?</h3></summary>
+        <p>Güncel kural kâğıtlarının çoğunda El Değiştirme Jokeri ve üzerine kural yazılabilen boş Jokerler 40’ar puandır. Bazı baskılarda 50 yazar; kutundan çıkan kâğıda bak. Kart sayacında bu kartlar için 40 puanlık bir tuş var.</p></details>
+        <details><summary><h3>UNO’yu en yüksek puan mı kazanır, en düşük puan mı?</h3></summary>
+        <p>Sayım kuralına bağlı. Standart sayımda puanı turu bitiren oyuncu topladığı için 500’e ilk ulaşan, yani en yüksek puanlı oyuncu kazanır. Alternatif sayımda herkes kendi elinde kalanı yazar; biri 500’e ulaştığında en düşük puanlı oyuncu kazanır.</p></details>
+        <details><summary><h3>Puanlar sayfayı kapatınca kaybolur mu?</h3></summary>
+        <p>Hayır. Puanlar tarayıcının kendi hafızasında tutulur; sekmeyi kapatıp aynı cihazdan geri döndüğünde oyun kaldığı yerden devam eder.</p></details>
+        <details><summary><h3>Yanlış girdiğim turu düzeltebilir miyim?</h3></summary>
+        <p>Evet. Kaydettikten hemen sonra Geri al düğmesine dokunabilir ya da tur geçmişindeki × ile istediğin turu silebilirsin; bütün toplamlar anında yeniden hesaplanır. Oyuncu adlarını da oyunun ortasında değiştirebilirsin.</p></details>
+        <details><summary><h3>Kaç kişi oynayabilir?</h3></summary>
+        <p>Bu tablo 4 oyuncu için tasarlandı — UNO’nun en yaygın oynandığı masa düzeni.</p></details>
+        <details><summary><h3>Ücretsiz mi, üyelik gerekiyor mu?</h3></summary>
+        <p>Tamamen ücretsiz ve üyeliksiz. Sayfayı açman yeterli; telefonda ana ekrana ekleyip uygulama gibi de kullanabilirsin.</p></details>
+        <details><summary><h3>iPhone ve Android’de çalışıyor mu?</h3></summary>
+        <p>Evet. Her telefon tarayıcısında çalışır; Safari ya da Chrome’dan ana ekrana ekleyip uygulama gibi açabilirsin. Mağazadan bir şey indirmen gerekmez.</p></details>
+      </div>
     </section>
   </article>
 </main>
 
-<footer class="sitefoot"><div>
-  <span>Açık kaynak · <a href="https://github.com/mucahitgurbuz/uno-puan-masasi">GitHub’da kaynağı gör</a></span>
-  <span><a href="https://mucahitgurbuz.dev">Mücahit Gürbüz</a></span>
-  <span class="tm">UNO, Mattel’in tescilli markasıdır. Bu araç bağımsız bir puan tablosudur; Mattel ile bir ilişkisi yoktur.</span>
+<footer class="sitefoot"><div class="wrap">
+  <div class="foot-brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><path fill="#E0262D" d="M15 0h17v32H0V15A15 15 0 0 1 15 0z"/><path fill="#F7B500" d="M32 0h17a15 15 0 0 1 15 15v17H32z"/><path fill="#1668C9" d="M0 32h32v32H15A15 15 0 0 1 0 49z"/><path fill="#1A9A52" d="M32 32h32v17a15 15 0 0 1-15 15H32z"/><ellipse cx="33.5" cy="33.5" rx="23.5" ry="15" fill="#17141F" transform="rotate(-24 33.5 33.5)"/><ellipse cx="32" cy="32" rx="23.5" ry="15" fill="#fff" transform="rotate(-24 32 32)"/><path fill="#17141F" d="M27 27.5l7-5.5h3.2l-3.6 20h-6l2.6-14.2-4.2 3.1z"/></svg><span>UNO Puan Masası</span></div>
+  <div class="foot-links">
+    <span>Geliştiren: <a href="https://mucahitgurbuz.dev" rel="author">Mücahit Gürbüz</a></span>
+    <a href="https://github.com/mucahitgurbuz/uno-puan-masasi">GitHub’da açık kaynak</a>
+    <span>Güncelleme: <time datetime="2026-12-08">Aralık 2026</time></span>
+  </div>
+  <small>UNO, Mattel’in tescilli markasıdır. Bu araç bağımsız bir puan tablosudur; Mattel ile bir ilişkisi yoktur.</small>
 </div></footer>
 
-<script src="../assets/app.js"></script>
+<script src="../assets/app.js" defer></script>
 </body>
 </html>

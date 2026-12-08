@@ -1,15 +1,16 @@
 {
-  "name": "UNO Scoreboard",
-  "short_name": "UNO",
-  "description": "Marcador de UNO gratis para 4 jugadores. Toca las cartas que quedan y suma los puntos solo: rondas, clasificación y la carrera a 500 en una pantalla.",
+  "id": "https://mucahitgurbuz.github.io/uno-puan-masasi/es/",
+  "name": "Marcador de UNO",
+  "short_name": "UNO Puntos",
+  "description": "Marcador de UNO gratis para 4 jugadores. Toca las cartas que quedan y suma los puntos solo: rondas, clasificación y quién se acerca a 500. Sin registro.",
   "lang": "es",
   "dir": "ltr",
   "start_url": "https://mucahitgurbuz.github.io/uno-puan-masasi/es/",
   "scope": "https://mucahitgurbuz.github.io/uno-puan-masasi/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#131019",
-  "theme_color": "#131019",
+  "orientation": "any",
+  "background_color": "#17141F",
+  "theme_color": "#17141F",
   "categories": [
     "games",
     "utilities"
