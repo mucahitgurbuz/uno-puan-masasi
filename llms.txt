@@ -1,0 +1,84 @@
+# UNO Scoreboard
+
+> Free web scoreboard and points calculator for four-player UNO. Players tap the cards left in each hand and the page adds the points, keeps the round history and shows who is closest to the goal. No account, no install, no ads; scores stay in the browser. Available in English, Turkish, German and Spanish.
+
+## Pages
+
+- [UNO Scoreboard (English)](https://mucahitgurbuz.github.io/uno-puan-masasi/): Free UNO score keeper for 4 players. Tap the cards left in each hand and it adds the points, tracks every round and shows who's closest to 500. No sign-up.
+- [UNO Puan Masası (Türkçe)](https://mucahitgurbuz.github.io/uno-puan-masasi/tr/): 4 kişilik UNO için ücretsiz puan tablosu. Elde kalan kartlara dokun, puanı kendisi hesaplasın; turları ve sıralamayı tek ekranda gör. Üyelik yok.
+- [UNO Punktezähler (Deutsch)](https://mucahitgurbuz.github.io/uno-puan-masasi/de/): Kostenloser UNO-Punktezähler für 4 Spieler. Restkarten antippen, die Punkte rechnet er selbst – mit Rundenverlauf und Rangliste bis 500. Ohne Anmeldung.
+- [Marcador de UNO (Español)](https://mucahitgurbuz.github.io/uno-puan-masasi/es/): Marcador de UNO gratis para 4 jugadores. Toca las cartas que quedan y suma los puntos solo: rondas, clasificación y quién se acerca a 500. Sin registro.
+
+## UNO scoring, in short
+
+In UNO, a round ends when one player plays their last card. That player scores the cards left in everyone else's hands: number cards count their face value, Skip, Reverse and Draw Two count 20 each, and Wild and Wild Draw Four count 50 each. The first player to reach 500 points wins the game.
+
+| Card | Points |
+|---|---|
+| Number cards 0–9 | Face value |
+| Skip | 20 |
+| Reverse | 20 |
+| Draw Two | 20 |
+| Wild | 50 |
+| Wild Draw Four | 50 |
+| Wild Swap Hands · blank Wild | 40 (newer decks only) |
+
+- **Winner collects (standard rule):** The player who goes out takes the points of every card left in the other three hands, all of it in their own column. Nobody else scores that round. The first player to reach 500 wins the game.
+- **Everyone counts their own (alternative rule):** Nobody scores off anyone else's cards: each player adds what is left in their own hand to their own column, and whoever went out adds zero. When one player reaches 500, the player with the lowest score wins. The number is a line to stay under instead of a target, and the bar on each card fills accordingly.
+
+## How to use the scoreboard
+
+1. Open Players & rules, type the four names and choose the scoring rule and the points you play to — 500 by default.
+2. When a round ends, tap Score round.
+3. Tap the player who went out.
+4. For each of the other three, tap every card left in their hand — or type the total if you have already added it up.
+5. Tap Save round. The points land on the cards and in the round history.
+
+## Frequently asked questions
+
+### How do you keep score in UNO?
+
+When a round ends, every card still in a hand is worth points: number cards their face value, Skip, Reverse and Draw Two 20 each, Wild and Wild Draw Four 50 each. Under the standard rule the player who went out collects all of it; under the alternative rule everyone writes down their own. The game runs to 500 points.
+
+### How many points does a game of UNO go to?
+
+The official rules end the game at 500 points. Shorter games to 200 or 300 are common house rules — set the number you play to under “Players & rules” and the standings and the end of the game follow it.
+
+### How many points is a Wild card in UNO?
+
+Wild and Wild Draw Four are 50 points each. Skip, Reverse and Draw Two are 20 each, and number cards count their face value.
+
+### How many points are Wild Swap Hands and the blank Wild cards?
+
+Most current rule sheets count Wild Swap Hands and the blank, customizable Wild cards as 40 points each. Some editions print 50, so check the sheet that came in your box. The card counter has a 40-point key for them.
+
+### Who wins UNO: the highest or the lowest score?
+
+It depends on the scoring rule. With standard scoring the player who goes out collects the points, so the first to 500 — the highest score — wins. With the alternative scoring everyone adds up their own leftover cards, so when someone reaches 500 the lowest score wins.
+
+### Do the scores survive closing the page?
+
+Yes. Scores are kept in your browser, so closing the tab and coming back on the same device picks the game up where you left it.
+
+### Can I fix a round I entered wrong?
+
+Yes. Tap Undo right after saving, or delete any round from the round history with ×; every total recalculates immediately. You can rename players mid-game too.
+
+### How many players does it handle?
+
+This scoreboard is built for 4 players — the table UNO is most often played at.
+
+### Is it free? Do I need an account?
+
+It is free and needs no account. Open the page and play; on a phone you can add it to your home screen and use it like an app.
+
+### Does it work on iPhone and Android?
+
+Yes. It runs in any phone browser, and from Safari or Chrome you can add it to your home screen and open it like an app. Nothing to install from a store.
+
+## About
+
+- Author: Mücahit Gürbüz (https://mucahitgurbuz.dev)
+- Source code: https://github.com/mucahitgurbuz/uno-puan-masasi (MIT licence)
+- Last updated: 2026-12-08
+- UNO is a registered trademark of Mattel. This is an independent scoreboard with no affiliation to Mattel.
